@@ -1,0 +1,19 @@
+# Downloaded binaries and archives (re-downloadable)
+*.zip
+*.tar.gz
+*.tar.xz
+*.bin
+
+# Staging folders (extracted from archives above)
+koreader-staging/
+winterbreak-staging/
+mrpi-staging/
+peki-staging/
+renameotabin-staging/
+
+# Cloned repos (not ours)
+kdashboard/
+
+# macOS junk
+.DS_Store
+._*
