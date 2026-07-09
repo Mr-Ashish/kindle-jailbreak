@@ -295,3 +295,22 @@ Replace Amazon's stock screensaver with anime pixel art when using KOReader.
 | Waneella (artist) | https://waneella.com |
 | Kindle image converter | https://crowned.github.io/kindlesaver/ |
 | Reader Backdrop (more wallpapers) | https://readerbackdrop.com/ |
+
+## Local Files (gitignored — not in repo)
+
+These were downloaded/extracted during the jailbreak. Re-downloadable from the links above.
+
+| Path | What |
+|---|---|
+| `WinterBreak.tar.gz` | WinterBreak jailbreak archive (Mesquito WebKit exploit) |
+| `winterbreak-staging/` | Extracted WinterBreak — HTML/JS exploit + dialoger |
+| `Update_hotfix_universal.bin` | Hotfix installer to persist jailbreak across reboots |
+| `PEKI.zip` | KUAL launcher (Kindle Unified Application Launcher) |
+| `peki-staging/` | Extracted PEKI — KUAL.jar + KUAL.sh |
+| `kual-mrinstaller-khf.tar.xz` | MobileRead Package Installer for hard-float firmware |
+| `mrpi-staging/` | Extracted MRPI — extensions/MRInstaller + mrpackages |
+| `renameotabin.zip` | OTA blocker — renames system update binaries |
+| `renameotabin-staging/` | Extracted renameotabin — KUAL extension with rename.sh/restore.sh |
+| `koreader-kindlehf-v2026.03.zip` | KOReader v2026.03 hard-float build (38 MB) |
+| `koreader-staging/` | Extracted KOReader — full app (82 MB, ~2195 files) + KUAL extension |
+| `kdashboard/` | Cloned kdashboard repo (not used — switched to KOReader) |
